@@ -1,0 +1,21 @@
+{
+  "name": "cineverse",
+  "version": "9.0.0",
+  "description": "CineVerse | React movie ticket booking frontend",
+  "scripts": {
+    "dev": "vite --host localhost",
+    "start": "vite --host localhost",
+    "build": "vite build",
+    "preview": "vite preview --host localhost"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}

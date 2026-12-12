@@ -1,0 +1,7 @@
+<!-- CineVerse red-and-white cinema ticket with a play symbol. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#e83850"/>
+  <path fill="#fff" d="M14 17h36a4 4 0 0 1 4 4v7a5 5 0 0 0 0 10v5a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4v-5a5 5 0 0 0 0-10v-7a4 4 0 0 1 4-4Z"/>
+  <path fill="#e83850" d="m26 23 15 9-15 9z"/>
+  <path stroke="#e83850" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4" d="M46 20v24"/>
+</svg>
